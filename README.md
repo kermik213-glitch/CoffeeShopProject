@@ -1,1 +1,1 @@
-!(preview.png)
+![Превью проекта](preview.png)
